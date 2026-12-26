@@ -1,6 +1,6 @@
 cask "statsdirect" do
-  version "1.3.2"
-  sha256 "8b898f747a952fe8244103eb0c5bf835241c4a2b6e6b5c942757f0ec15e85e52"
+  version "1.3.3"
+  sha256 "7c27c552b0021c4f6058d1aac30aa638f2cc3ed000203897700293a4ee88ff54"
 
   url "https://github.com/iain-buchan/statsdirect-mac/releases/download/v#{version}/StatsDirect-#{version}-macOS-arm64.zip"
   name "StatsDirect"
